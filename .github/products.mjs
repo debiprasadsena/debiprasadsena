@@ -31,13 +31,24 @@ const projects=[
 ];
 projects.forEach(([name,kind,desc,line,bg,accent,c,art],i)=>{
  const slug=name.toLowerCase().replace(' ','-');
- // Transparent margins preserve the gutters in GitHub's Markdown renderer.
- save(slug,428,216,name+' · '+kind+' · '+desc+' '+line,
- g(9,10,panel(410,196,bg,accent)+
+ // Only the facing edges have a gutter. The visible outer edges meet the headings.
+ save(slug,420,206,name+' · '+kind+' · '+desc+' '+line,
+ g(i%2*10,Math.floor(i/2)*10,panel(410,196,bg,accent)+
  r(24,24,7,7,c,2)+t(40,33,kind.toUpperCase(),15,c,700,true)+
  t(23,88,name,i===3?27:36,white,700)+
  t(24,135,desc,19,white)+t(24,161,line,19,white)+
  g(286,57,a('float',art,-i),2.65)+star(266,38,c,2)+star(376,168,c,2)+arrow(371,22,c)));
+ const lines=[
+  ['Share assignments','and track reviews.'],
+  ['Compare Odia','calendars.'],
+  ['Hear labels read','in 11 languages.'],
+  ['Explore how festival','dates are set.']
+ ][i];
+ save(slug+'-small',200,244,name+' · '+kind,g(i%2*6,Math.floor(i/2)*6,
+ panel(194,238,bg,accent)+t(14,24,kind.toUpperCase(),13,c,700,true)+arrow(165,12,c)+
+ g(56,39,a('float',art,-i),2.1)+star(30,66,c,2)+star(151,99,c,2)+
+ t(13,160,name,i===3?18:23,white,700)+t(14,191,lines[0],16,white)+t(14,213,lines[1],16,white)));
+
 });
 save('now',800,42,'Currently working on',r(0,0,800,42,'#212538',8)+a('spark',r(16,15,12,12,'#7ceaae',6))+t(40,27,'CURRENTLY WORKING ON',16,'#b9fadc',700,true)+repeat(12,i=>r(635+i*12,16,8,10,['#7ceaae','#609880','#427c72','#355660'][i%4])));
 save('intro',800,87,'Hey, I’m Debi. Product designer and builder in Bengaluru.',

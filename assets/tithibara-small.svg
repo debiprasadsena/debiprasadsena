@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="488" viewBox="0 0 200 244">
+<title>Tithibara · Product</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.type{animation:type 1.7s steps(14) both}
+.float{animation:float 3s steps(5) infinite alternate}
+.spark{animation:spark 2.4s steps(3) infinite alternate}
+.scan{animation:scan 3s steps(26) infinite alternate}
+.wave{animation:wave .7s steps(4) infinite alternate}
+.blink{animation:blink 4s steps(1) infinite}
+}
+@keyframes type{from{transform:translateX(-214px)}to{transform:translateX(0)}}
+@keyframes float{to{transform:translateY(-4px)}}
+@keyframes spark{to{opacity:.25}}
+@keyframes scan{to{transform:translateY(34px)}}
+@keyframes wave{to{transform:scaleY(.25)}}
+@keyframes blink{95%{opacity:0}}
+</style>
+<g transform="translate(6 0) scale(1)"><rect x="0" y="0" width="194" height="238" rx="14" fill="#642237"/><defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#9a4050"/></pattern><linearGradient id="fade"><stop stop-color="#642237"/><stop offset=".98" stop-color="#642237" stop-opacity="0"/></linearGradient></defs><rect x="93.11999999999999" y="0" width="100.88000000000001" height="238" rx="14" fill="url(#dots)"/><rect x="93.11999999999999" y="0" width="89.24000000000001" height="238" rx="0" fill="url(#fade)"/><text x="14" y="24" fill="#ffdb8d" font-family="Menlo,Consolas,monospace" font-weight="700" font-size="13">PRODUCT</text><g transform="translate(165 12) scale(1)"><path d="M0 0h14v14h-3V5L2 14l-2-2 9-9H0z" fill="#ffdb8d"/></g><g transform="translate(56 39) scale(2.1)"><g class="float" style="animation-delay:-1s"><rect x="1" y="5" width="36" height="33" rx="4" fill="#ab542d"/><rect x="1" y="3" width="36" height="33" rx="4" fill="#ffd477"/><path d="M1 15V6h2V3h32v2h2v10z" fill="#c92f4d"/><rect x="8" y="0" width="4" height="9" rx="1" fill="#fffaee"/><rect x="26" y="0" width="4" height="9" rx="1" fill="#fffaee"/><path d="M16 20h7v10h3v2H13v-2h5v-7h-2z" fill="#8d2437"/><g class="spark" style="animation-delay:0s"><path d="M28 36v-8h9z" fill="#fffaee"/></g></g></g><g transform="translate(30 66) scale(2)"><g class="spark" style="animation-delay:0s"><path d="M2 0h1v2h2v1H3v2H2V3H0V2h2z" fill="#ffdb8d"/></g></g><g transform="translate(151 99) scale(2)"><g class="spark" style="animation-delay:-1s"><path d="M2 0h1v2h2v1H3v2H2V3H0V2h2z" fill="#ffdb8d"/></g></g><text x="13" y="160" fill="#fffaee" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="23">Tithibara</text><text x="14" y="191" fill="#fffaee" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="16">Compare Odia</text><text x="14" y="213" fill="#fffaee" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="16">calendars.</text></g>
+</svg>

@@ -89,8 +89,8 @@ for(const mobile of [false,true]){
 // A narrow night train leaves the studio and leads into the native profile.
 const train=repeat(3,i=>g(i*46,0,r(0,0,45,13,'#a7a6cf',3)+
  r(0,9,45,3,'#916ad8')+repeat(6,j=>r(3+j*7,2,5,5,'#ffe1a6'))));
-save('footer',800,48,'Bengaluru at dusk',
+save('footer',800,80,'Bengaluru at dusk',g(0,32,
  '<style>@media(prefers-reduced-motion:no-preference){.metro{animation:ride 24s linear infinite}}@keyframes ride{from{transform:translateX(-420px)}to{transform:translateX(530px)}}</style>'+
  r(0,0,800,48,'#212139',8)+repeat(19,i=>star(i*43+6,3+(i*7)%17,'#f6cf99'))+
  repeat(41,i=>{const h=7+(i*13)%21;return g(i*20,43-h,r(0,0,18,h,'#3e3b5c')+repeat(3,j=>r(j*5+2,3,3,3,(i+j)%4?'#665986':'#ffb57b')))})+
- r(0,38,800,6,'#12162b')+g(278,25,a('metro',train,-9))+r(0,38,800,2,'#82739c'));
+ r(0,38,800,6,'#12162b')+g(278,25,a('metro',train,-9))+r(0,38,800,2,'#82739c')));

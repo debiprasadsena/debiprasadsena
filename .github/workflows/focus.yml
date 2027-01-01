@@ -1,16 +1,24 @@
 name: Update current project
 on:
+  schedule:
+    - cron: '17 */6 * * *'
   workflow_dispatch:
     inputs:
+      mode:
+        description: Pin a project, resume automatic selection, or refresh the current mode
+        type: choice
+        options: [pin, auto, refresh]
+        required: true
       project:
-        description: Project name
-        required: true
+        description: Project to pin
+        type: choice
+        options: [tithibara, portfolio, assignly, learning, ohomed, kadom, custom]
+      title:
+        description: Optional title (required for custom)
       url:
-        description: Public project URL (https)
-        required: true
+        description: Optional public HTTPS link (required for custom)
       note:
-        description: What are you working on?
-        required: true
+        description: Optional description (required for custom, max 150 characters)
 permissions:
   contents: write
 concurrency: profile-focus
@@ -19,15 +27,23 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Update the profile
+        with:
+          ref: main
+      - name: Choose and draw the project
         env:
+          MODE: ${{ inputs.mode || 'refresh' }}
           PROJECT: ${{ inputs.project }}
-          URL: ${{ inputs.url }}
+          TITLE: ${{ inputs.title }}
+          LINK: ${{ inputs.url }}
           NOTE: ${{ inputs.note }}
+          GITHUB_TOKEN: ${{ github.token }}
+          FOCUS_SOURCES: ${{ secrets.FOCUS_SOURCES }}
+          FOCUS_READ_TOKEN: ${{ secrets.FOCUS_READ_TOKEN }}
+        run: node .github/focus.mjs
+      - name: Publish changed files
         run: |
-          node .github/focus.mjs
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md .github/focus.json assets/now.svg assets/now-small.svg
           git diff --cached --quiet || git commit -m "Update current project"
           git push

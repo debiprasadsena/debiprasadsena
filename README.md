@@ -9,10 +9,9 @@
 
 <p align="left"><a href="https://debiprasadsena.com/"><picture><source media="(max-width: 480px)" width="50%" srcset="assets/link-portfolio-compact.svg"><img src="assets/link-portfolio.svg" alt="Portfolio"></picture></a><a href="https://www.linkedin.com/in/debiprasadsena"><picture><source media="(max-width: 480px)" width="50%" srcset="assets/link-linkedin-compact.svg"><img src="assets/link-linkedin.svg" alt="LinkedIn"></picture></a><a href="https://www.instagram.com/debiprasad_sena/"><picture><source media="(max-width: 480px)" width="50%" srcset="assets/link-instagram-compact.svg"><img src="assets/link-instagram.svg" alt="Instagram"></picture></a><a href="mailto:hi@debiprasadsena.com"><picture><source media="(max-width: 480px)" width="50%" srcset="assets/link-email-compact.svg"><img src="assets/link-email.svg" alt="Email"></picture></a></p>
 
-<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/now-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/now.png"><source media="(max-width: 600px)" srcset="assets/now-small.svg"><img width="100%" src="assets/now.svg" alt="Currently working on"></picture>
 
 <!-- focus:start -->
-**[Tithibara](<https://tithibara.com/new-year>)** — New Year Invitation creation on Tithibara
+<a href="https://tithibara.com/new-year"><picture><source media="(max-width: 600px)" srcset="assets/now-small.svg"><img width="100%" src="assets/now.svg" alt="Currently working on Tithibara — I’m building a way to create and share New Year invitations in Tithibara."></picture></a>
 <!-- focus:end -->
 
 ### Products &amp; explorations

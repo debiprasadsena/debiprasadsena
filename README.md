@@ -28,13 +28,5 @@
 
 <picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/skills-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/skills.png"><source media="(max-width: 600px)" srcset="assets/skills-small.svg"><img width="100%" src="assets/skills.svg" alt="Product strategy and prioritization, interface design and design systems, interaction design and prototyping, AI-assisted coding."></picture>
 
-<details>
-<summary>Open the secret folder</summary>
-
-The four letters on my monitor are also my process. **D**esign, **e**xplore, **b**uild, **i**terate. [Play with the letters in my studio ↗](https://debiprasadsena.com/)
-
-[Look inside OhoMed ↗](https://github.com/debiprasadsena/ohomed) · [Explore the Odia calendar ↗](https://learn.tithibara.com/)
-
-</details>
 
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/footer.png"><img width="100%" src="assets/footer.svg" alt=""></picture>

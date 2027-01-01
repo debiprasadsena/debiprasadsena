@@ -7,7 +7,7 @@
 
 <picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/intro-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/intro.png"><source media="(max-width: 600px)" srcset="assets/intro-small.svg"><img width="100%" src="assets/intro.svg" alt="Hey, I’m Debi. Product designer and builder in Bengaluru."></picture>
 
-<p align="center">
+<p align="left">
   <a href="https://debiprasadsena.com/"><picture><source media="(max-width: 480px)" srcset="assets/link-portfolio-compact.svg"><img src="assets/link-portfolio.svg" alt="Portfolio"></picture></a>
   <a href="https://www.linkedin.com/in/debiprasadsena"><picture><source media="(max-width: 480px)" srcset="assets/link-linkedin-compact.svg"><img src="assets/link-linkedin.svg" alt="LinkedIn"></picture></a>
   <a href="mailto:hi@debiprasadsena.com"><picture><source media="(max-width: 480px)" srcset="assets/link-email-compact.svg"><img src="assets/link-email.svg" alt="Email"></picture></a>

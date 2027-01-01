@@ -17,9 +17,9 @@ for(const [id,label,icon,stroke,bg,width] of [
  for(const compact of [false,true]){
   const w=compact?width-25:width;
   const h=compact?38:44;
-  const art=r(2,1,w-4,h-2,stroke,h/2)+r(3,2,w-6,h-4,bg,h/2)+
-    g(compact?11:17,compact?11:12,icon,compact?1:1.25)+
-    t(compact?33:45,compact?24:27,label,compact?13:15,'#fff8ef',600);
+  const art=r(0,0,w-5,h,stroke,7)+r(1,1,w-7,h-2,bg,6)+
+    g(compact?9:14,compact?11:12,icon,compact?1:1.25)+
+    t(compact?31:42,compact?24:27,label,compact?13:15,'#fff8ef',600);
   writeFileSync('assets/link-'+id+(compact?'-compact':'')+'.svg',
    `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><title>${label}</title>${art}</svg>\n`);
  }

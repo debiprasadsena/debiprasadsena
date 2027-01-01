@@ -50,7 +50,7 @@ projects.forEach(([name,kind,desc,line,bg,accent,c,art],i)=>{
  t(13,160,name,i===3?18:23,white,700)+t(14,191,lines[0],16,white)+t(14,213,lines[1],16,white)));
 
 });
-save('now',800,42,'Currently working on',r(0,0,800,42,'#212538',8)+a('spark',r(16,15,12,12,'#7ceaae',6))+t(40,27,'CURRENTLY WORKING ON',16,'#b9fadc',700,true)+repeat(12,i=>r(635+i*12,16,8,10,['#7ceaae','#609880','#427c72','#355660'][i%4])));
+save('now',800,60,'Currently working on',g(0,18,r(0,0,800,42,'#212538',8)+a('spark',r(16,15,12,12,'#7ceaae',6))+t(40,27,'CURRENTLY WORKING ON',16,'#b9fadc',700,true)+repeat(12,i=>r(635+i*12,16,8,10,['#7ceaae','#609880','#427c72','#355660'][i%4]))));
 save('intro',800,87,'Hey, I’m Debi. Product designer and builder in Bengaluru.',
  r(0,0,800,87,'#202033',10)+t(20,37,'Hey, I’m Debi.',32,white,700)+
  t(21,68,'Product designer and builder in Bengaluru.',20,'#e1def6')+
@@ -58,7 +58,7 @@ save('intro',800,87,'Hey, I’m Debi. Product designer and builder in Bengaluru.
  a('type',r(233,10,235,32,'#202033')+a('blink',r(233,14,4,28,'#ffbf76'))));
 // Narrow profile layouts use shorter lines and larger lettering.
 save('intro-small',394,76,'Hey, I’m Debi.',r(0,0,394,76,'#202033',9)+t(14,32,'Hey, I’m Debi.',25,white,700)+a('blink',r(183,12,3,23,'#ffbf76'))+t(14,59,'Product designer and builder in Bengaluru.',17,white));
-save('now-small',394,36,'Currently working on',r(0,0,394,36,'#212538',8)+a('spark',r(14,12,12,12,'#7ceaae',6))+t(36,23,'CURRENTLY WORKING ON',14,'#b9fadc',700,true));
+save('now-small',394,50,'Currently working on',g(0,14,r(0,0,394,36,'#212538',8)+a('spark',r(14,12,12,12,'#7ceaae',6))+t(36,23,'CURRENTLY WORKING ON',14,'#b9fadc',700,true)));
 
 // Four pixel illustrations, each paired with a concrete part of the work.
 const compass=r(2,2,18,18,'#b97737',6)+r(2,1,18,18,'#ffcb78',6)+

@@ -12,7 +12,7 @@
 <picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/now-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/now.png"><source media="(max-width: 600px)" srcset="assets/now-small.svg"><img width="100%" src="assets/now.svg" alt="Currently working on"></picture>
 
 <!-- focus:start -->
-**[My portfolio](https://debiprasadsena.com/)** — I’m building a virtual studio where you can explore my projects and peek at my bookshelf.
+**[Tithibara](<https://tithibara.com/new-year>)** — New Year Invitation creation on Tithibara
 <!-- focus:end -->
 
 ### Products &amp; explorations

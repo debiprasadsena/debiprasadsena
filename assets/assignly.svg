@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="348" viewBox="0 0 394 174">
+<title>Assignly · Share design assignments and track reviews.</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.type{animation:type 1.7s steps(14) both}
+.float{animation:float 3s steps(5) infinite alternate}
+.spark{animation:spark 2.4s steps(3) infinite alternate}
+.scan{animation:scan 3s steps(26) infinite alternate}
+.wave{animation:wave .7s steps(4) infinite alternate}
+.blink{animation:blink 4s steps(1) infinite}
+}
+@keyframes type{from{transform:translateX(-214px)}to{transform:translateX(0)}}
+@keyframes float{to{transform:translateY(-4px)}}
+@keyframes spark{to{opacity:.25}}
+@keyframes scan{to{transform:translateY(34px)}}
+@keyframes wave{to{transform:scaleY(.25)}}
+@keyframes blink{95%{opacity:0}}
+</style>
+<rect x="0" y="0" width="394" height="174" rx="14" fill="#302456"/><defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><rect width="2" height="2" fill="#614e95"/></pattern><linearGradient id="fade"><stop stop-color="#302456"/><stop offset=".98" stop-color="#302456" stop-opacity="0"/></linearGradient></defs><rect x="189.12" y="0" width="204.88" height="174" rx="14" fill="url(#dots)"/><rect x="189.12" y="0" width="181.24" height="174" rx="0" fill="url(#fade)"/><text x="21" y="30" fill="#decbff" font-family="Menlo,Consolas,monospace" font-weight="700" font-size="13">02   /   EXPERIMENT</text><text x="20" y="80" fill="#fffaee" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="37">Assignly</text><text x="21" y="119" fill="#fffaee" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="18">Share design assignments</text><text x="21" y="144" fill="#fffaee" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="18">and track reviews.</text><g transform="translate(277 49) scale(2.45)"><g class="float" style="animation-delay:-2s"><path d="M0 6h14v4h21v25H0z" fill="#8b75e1"/><g class="float" style="animation-delay:0s"><rect x="5" y="3" width="25" height="23" rx="0" fill="#faf0e5"/><rect x="8" y="6" width="10" height="2" rx="0" fill="#7257b4"/><rect x="8" y="11" width="17" height="1" rx="0" fill="#ad9ad8"/><rect x="8" y="14" width="14" height="1" rx="0" fill="#ad9ad8"/></g><path d="M0 17h37v16h-2v3H2v-2H0z" fill="#c4a5ff"/><rect x="0" y="17" width="37" height="2" rx="0" fill="#edd7ff"/><path d="M23 26v-7h2v-2h8v2h2v7h-3v-6h-6v6z" fill="#392969"/><rect x="21" y="24" width="16" height="13" rx="2" fill="#ffcf72"/><rect x="28" y="28" width="3" height="6" rx="0" fill="#4c3257"/></g></g><g transform="translate(257 51) scale(2)"><g class="spark" style="animation-delay:-2s"><path d="M2 0h1v2h2v1H3v2H2V3H0V2h2z" fill="#decbff"/></g></g><g transform="translate(360 138) scale(2)"><g class="spark" style="animation-delay:0s"><path d="M2 0h1v2h2v1H3v2H2V3H0V2h2z" fill="#decbff"/></g></g><g transform="translate(355 19) scale(1)"><path d="M0 0h14v14h-3V5L2 14l-2-2 9-9H0z" fill="#decbff"/></g>
+</svg>

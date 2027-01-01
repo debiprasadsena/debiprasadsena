@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="788" height="152" viewBox="0 0 394 76">
+<title>Hey, I’m Debi.</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.type{animation:type 1.7s steps(14) both}
+.float{animation:float 3s steps(5) infinite alternate}
+.spark{animation:spark 2.4s steps(3) infinite alternate}
+.scan{animation:scan 3s steps(26) infinite alternate}
+.wave{animation:wave .7s steps(4) infinite alternate}
+.blink{animation:blink 4s steps(1) infinite}
+}
+@keyframes type{from{transform:translateX(-214px)}to{transform:translateX(0)}}
+@keyframes float{to{transform:translateY(-4px)}}
+@keyframes spark{to{opacity:.25}}
+@keyframes scan{to{transform:translateY(34px)}}
+@keyframes wave{to{transform:scaleY(.25)}}
+@keyframes blink{95%{opacity:0}}
+</style>
+<rect x="0" y="0" width="394" height="76" rx="9" fill="#202033"/><text x="14" y="32" fill="#fffaee" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25">Hey, I’m Debi.</text><g class="blink" style="animation-delay:0s"><rect x="183" y="12" width="3" height="23" rx="0" fill="#ffbf76"/></g><text x="14" y="59" fill="#fffaee" font-family="Arial,Helvetica,sans-serif" font-weight="500" font-size="17">Product designer and maker in Bengaluru.</text>
+</svg>

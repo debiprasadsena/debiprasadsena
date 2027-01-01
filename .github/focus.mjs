@@ -7,7 +7,7 @@ function plain(value) {
 }
 const url = new URL(link);
 if (url.protocol !== 'https:' || url.username || url.password) throw Error('Use a public HTTPS link.');
-const focus = `**Currently working on** · [${plain(PROJECT)}](<${url.href}>) — ${plain(NOTE)}`;
+const focus = `**[${plain(PROJECT)}](<${url.href}>)** — ${plain(NOTE)}`;
 const file = 'README.md';
 const source = readFileSync(file, 'utf8');
 const section = /<!-- focus:start -->[\s\S]*?<!-- focus:end -->/;

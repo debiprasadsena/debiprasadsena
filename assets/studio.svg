@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 88" width="1280" height="352" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -7 320 95" width="1280" height="380" shape-rendering="crispEdges">
 <title>Debi’s studio after hours</title>
 <style>
 @media(prefers-reduced-motion:no-preference){
@@ -30,7 +30,7 @@
 </g>
 <g id="clock" fill="#ffb463"><path d="M0 0h2v7H1V1H0zM4 0h2v7H5V1H4z"/><path class="blink" d="M8 2h1v1H8zM8 5h1v1H8z"/></g>
 </defs>
-<rect width="320" height="88" fill="url(#wall)"/>
+<rect y="-7" width="320" height="95" fill="url(#wall)"/>
 <use href="#shelf" x="15" y="22"/><use href="#shelf" x="225" y="22"/>
 <use href="#books" x="59" y="5"/><use href="#books" transform="translate(84 10) scale(.7)"/>
 <!-- Trailing pothos -->
@@ -71,4 +71,4 @@
 <path fill="#29202d" d="M109 73h102v2h3v5H106v-5h3z"/>
 <path fill="#d2b6a0" d="M129 72h62v6h-62zM198 73h8v5h-8z"/>
 <path stroke="#74606a" stroke-dasharray="3 1" d="M130 73h60M130 75h60M130 77h12m36 0h12"/>
-</svg>
+<g transform="translate(51 56)"><path d="M1 4V0h2v2h2v1h5V2h2V0h2v12h4V8h2v6H0V4z" fill="#201b32"/><path d="M2 4V2h1v2h1v1H2zM11 4h1V2h1v3h-2z" fill="#ca806f"/><g class="blink" style="animation-delay:0s"><path d="M3 7h2v2H3zM10 7h2v2h-2z" fill="#ffd57b"/></g><rect x="7" y="9" width="1" height="1" rx="0" fill="#eb9381"/></g></svg>

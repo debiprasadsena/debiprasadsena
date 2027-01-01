@@ -1,0 +1,24 @@
+name: Grow the contribution garden
+on:
+  schedule:
+    - cron: '45 18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-focus
+jobs:
+  garden:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the last 28 days
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eo pipefail
+          gh api graphql -f query='query { user(login:"debiprasadsena"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}' --jq '.data.user.contributionsCollection.contributionCalendar.weeks | map(.contributionDays) | flatten | .[-28:]' | node .github/garden.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/garden.svg
+          git diff --cached --quiet || git commit -m "Grow the contribution garden"
+          git push

@@ -1,15 +1,15 @@
 <a href="https://debiprasadsena.com/">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/studio.png">
-    <img width="100%" src="assets/studio.svg" alt="Debi’s pixel studio after hours. Visit my portfolio.">
+    <img width="100%" src="assets/studio.svg" alt="Debi working in a pixel studio overlooking Bengaluru. Visit my portfolio.">
   </picture>
 </a>
 
-<picture><source media="(max-width: 600px)" srcset="assets/intro-small.svg"><img width="100%" src="assets/intro.svg" alt="Hey, I’m Debi. Product designer and builder in Bengaluru."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/intro-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/intro.png"><source media="(max-width: 600px)" srcset="assets/intro-small.svg"><img width="100%" src="assets/intro.svg" alt="Hey, I’m Debi. Product designer and builder in Bengaluru."></picture>
 
 <p align="center"><a href="https://debiprasadsena.com/">Portfolio ↗</a>　 ·　 <a href="https://www.linkedin.com/in/debiprasadsena">LinkedIn ↗</a>　 ·　 <a href="mailto:hi@debiprasadsena.com">Email me ↗</a></p>
 
-<picture><source media="(max-width: 600px)" srcset="assets/now-small.svg"><img width="100%" src="assets/now.svg" alt="Currently working on"></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/now-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/now.png"><source media="(max-width: 600px)" srcset="assets/now-small.svg"><img width="100%" src="assets/now.svg" alt="Currently working on"></picture>
 
 <!-- focus:start -->
 **[My portfolio](https://debiprasadsena.com/)** — Turning my desk into an interactive way to explore my work.
@@ -18,22 +18,16 @@
 ### Products &amp; explorations
 
 <p align="center">
-  <a href="https://assignly.space/"><img width="355" src="assets/assignly.svg" alt="Assignly · Share design assignments and track reviews."></a>
-  <a href="https://tithibara.com/"><img width="355" src="assets/tithibara.svg" alt="Tithibara · Compare Odia calendars and save lunar birthdays."></a>
+  <a href="https://assignly.space/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/assignly.png"><img width="360" src="assets/assignly.svg" alt="Assignly · Share design assignments and track reviews."></picture></a>
+  <a href="https://tithibara.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/tithibara.png"><img width="360" src="assets/tithibara.svg" alt="Tithibara · Compare Odia calendars and save lunar birthdays."></picture></a>
   <br>
-  <a href="https://ohomed.debiprasadsena.com/"><img width="355" src="assets/ohomed.svg" alt="OhoMed · A concept for hearing medicine labels in 11 Indian languages."></a>
-  <a href="https://learn.tithibara.com/"><img width="355" src="assets/tithibara-learning.svg" alt="Tithibara Learning · Explore how the Sun and Moon shape festival dates."></a>
+  <a href="https://ohomed.debiprasadsena.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/ohomed.png"><img width="360" src="assets/ohomed.svg" alt="OhoMed · A concept for hearing medicine labels in 11 Indian languages."></picture></a>
+  <a href="https://learn.tithibara.com/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/tithibara-learning.png"><img width="360" src="assets/tithibara-learning.svg" alt="Tithibara Learning · Explore how the Sun and Moon shape festival dates."></picture></a>
 </p>
 
-### Tools I use
+### My skills
 
-<picture><source media="(max-width: 600px)" srcset="assets/inventory-small.svg"><img width="100%" src="assets/inventory.svg" alt="My toolkit includes Figma, Claude Code and Codex."></picture>
-
-### My contribution garden
-
-Each plant represents a day on GitHub. The number below it shows how many contributions I made that day.
-
-<picture><source media="(max-width: 600px)" srcset="assets/garden-small.svg"><img width="100%" src="assets/garden.svg" alt="28 days of GitHub contributions in date order. A dash means no contributions, a sprout means 1–3, a pink bloom means 4–9 and a gold bloom means 10 or more."></picture>
+<picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/skills-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/skills.png"><source media="(max-width: 600px)" srcset="assets/skills-small.svg"><img width="100%" src="assets/skills.svg" alt="Product strategy and prioritization, interface design and design systems, interaction design and prototyping, AI-assisted coding."></picture>
 
 <details>
 <summary>Open the secret folder</summary>
@@ -43,3 +37,5 @@ The four letters on my monitor are also my process. **D**esign, **e**xplore, **b
 [Look inside OhoMed ↗](https://github.com/debiprasadsena/ohomed) · [Explore the Odia calendar ↗](https://learn.tithibara.com/)
 
 </details>
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/footer.png"><img width="100%" src="assets/footer.svg" alt=""></picture>

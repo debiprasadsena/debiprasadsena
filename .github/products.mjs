@@ -31,20 +31,14 @@ const projects=[
 ];
 projects.forEach(([name,kind,desc,line,bg,accent,c,art],i)=>{
  const slug=name.toLowerCase().replace(' ','-');
- save(slug,394,174,name+' · '+kind+' · '+desc+' '+line,
- panel(394,174,bg,accent)+t(21,30,'0'+(i+1)+'   /   '+kind.toUpperCase(),14,c,700,true)+
- t(20,80,name,i===3?26:37,white,700)+t(21,119,desc,18,white)+t(21,144,line,18,white)+
- g(277,49,a('float',art,-i),2.45)+star(257,41,c,2)+star(360,143,c,2)+arrow(355,19,c));
+ // Transparent margins preserve the gutters in GitHub's Markdown renderer.
+ save(slug,428,216,name+' · '+kind+' · '+desc+' '+line,
+ g(9,10,panel(410,196,bg,accent)+
+ r(24,24,7,7,c,2)+t(40,33,kind.toUpperCase(),15,c,700,true)+
+ t(23,88,name,i===3?27:36,white,700)+
+ t(24,135,desc,19,white)+t(24,161,line,19,white)+
+ g(286,57,a('float',art,-i),2.65)+star(266,38,c,2)+star(376,168,c,2)+arrow(371,22,c)));
 });
-const tools=[
- ['Figma',r(1,0,10,5,'#ff6943',2)+r(6,0,5,5,'#ff9782',2)+r(1,5,5,5,'#b883ff',2)+r(6,5,5,5,'#61caff',3)+r(1,10,5,5,'#34d2a0',3)],
- ['Claude Code',p('M1 3h12v3h2v4h-2v2h-1v2h-1v-2H9v2H8v-2H6v2H5v-2H3v2H2v-2H1v-2h-2V6h2z','#ec956f')+p('M3 6h1v3H3zM10 6h1v3h-1z','#231f35')],
- ['Codex',r(0,1,16,13,'#c5e8f8',2)+p('M3 4h2v1h1v1h1v3H6v1H5v1H3V9h2V6H3zM8 9h5v2H8z','#193959')]
-];
-save('inventory',800,97,'My toolkit · '+tools.map(e=>e[0]).join(', '),
- r(0,0,800,97,'#222235',11)+tools.map(([name,icon],i)=>g(8+i*263,6,
- r(0,0,256,85,'#33334a',7)+g(107,8,a('float',icon,-.43*i),2.8)+
- `<g text-anchor="middle">${t(128,72,name,16,white,600)}</g>`)).join(''));
 save('now',800,42,'Currently working on',r(0,0,800,42,'#212538',8)+a('spark',r(16,15,12,12,'#7ceaae',6))+t(40,27,'CURRENTLY WORKING ON',16,'#b9fadc',700,true)+repeat(12,i=>r(635+i*12,16,8,10,['#7ceaae','#609880','#427c72','#355660'][i%4])));
 save('intro',800,87,'Hey, I’m Debi. Product designer and builder in Bengaluru.',
  r(0,0,800,87,'#202033',10)+t(20,37,'Hey, I’m Debi.',32,white,700)+
@@ -54,5 +48,38 @@ save('intro',800,87,'Hey, I’m Debi. Product designer and builder in Bengaluru.
 // Narrow profile layouts use shorter lines and larger lettering.
 save('intro-small',394,76,'Hey, I’m Debi.',r(0,0,394,76,'#202033',9)+t(14,32,'Hey, I’m Debi.',25,white,700)+a('blink',r(183,12,3,23,'#ffbf76'))+t(14,59,'Product designer and builder in Bengaluru.',17,white));
 save('now-small',394,36,'Currently working on',r(0,0,394,36,'#212538',8)+a('spark',r(14,12,12,12,'#7ceaae',6))+t(36,23,'CURRENTLY WORKING ON',14,'#b9fadc',700,true));
-save('inventory-small',394,96,'My toolkit',r(0,0,394,96,'#222235',10)+tools.map(([name,icon],i)=>g(5+i*129,6,r(0,0,125,85,'#33334a',7)+g(42,8,a('float',icon,-.43*i),2.8)+
- '<g text-anchor="middle">'+t(62,72,name,16,white,600)+'</g>')).join(''));
+
+// Four pixel illustrations, each paired with a concrete part of the work.
+const compass=r(2,2,18,18,'#b97737',6)+r(2,1,18,18,'#ffcb78',6)+
+ r(4,3,14,14,'#373453',5)+p('M6 15l3-7 7-3-3 7z','#fff5da')+
+ p('M9 8l7-3-3 7z','#ff7557')+r(10,9,2,2,white)+star(17,0,'#ffe69b');
+const tiles=r(1,1,9,9,'#bf9eff',2)+r(12,1,9,9,'#79e4ce',5)+
+ p('M1 20l5-9 5 9z','#ff9965')+g(12,12,a('float',r(0,0,9,9,'#ffe6a2',2)),1);
+const pointer=p('M3 3v16l5-4 4 7 4-2-4-7h7z','#93e3ff')+
+ p('M5 7v8l3-3h5z','#3971bf')+a('spark',p('M11 0h2v4h-2zM16 5l4-4 1 1-4 4zM18 8h4v2h-4z',white));
+const terminal=r(0,3,22,16,'#7de1b8',2)+r(2,6,18,11,'#1d3038')+
+ p('M4 8h2v1h2v1h2v3H8v1H6v1H4v-2h2v-1h2v-1H6v-1H4z','#88ffce')+
+ a('blink',r(11,13,5,2,white))+star(14,-3,'#ffdb7b',1.7);
+const skills=[
+ ['Product','Strategy &amp; priorities',compass],
+ ['Design','UI &amp; design systems',tiles],
+ ['Interaction','Motion &amp; prototypes',pointer],
+ ['AI-assisted coding','Building &amp; testing',terminal]
+];
+for(const mobile of [false,true]){
+ const cols=mobile?2:4;
+ const center=(y,str,size,c,weight)=>'<g text-anchor="middle">'+t(96,y,str,size,c,weight)+'</g>';
+ save(mobile?'skills-small':'skills',mobile?394:798,mobile?278:134,'My skills',
+ skills.map(([title,detail,icon],i)=>g(i%cols*202,Math.floor(i/cols)*144,
+ r(0,0,192,134,'#242338',11)+g(72,14,icon,2.2)+
+ center(87,title,18,white,700)+center(112,detail,15,'#d1cde1',400))).join(''));
+}
+
+// A narrow night train leaves the studio and leads into the native profile.
+const train=repeat(3,i=>g(i*46,0,r(0,0,45,13,'#a7a6cf',3)+
+ r(0,9,45,3,'#916ad8')+repeat(6,j=>r(3+j*7,2,5,5,'#ffe1a6'))));
+save('footer',800,48,'Bengaluru at dusk',
+ '<style>@media(prefers-reduced-motion:no-preference){.metro{animation:ride 24s linear infinite}}@keyframes ride{from{transform:translateX(-420px)}to{transform:translateX(530px)}}</style>'+
+ r(0,0,800,48,'#212139',8)+repeat(19,i=>star(i*43+6,3+(i*7)%17,'#f6cf99'))+
+ repeat(41,i=>{const h=7+(i*13)%21;return g(i*20,43-h,r(0,0,18,h,'#3e3b5c')+repeat(3,j=>r(j*5+2,3,3,3,(i+j)%4?'#665986':'#ffb57b')))})+
+ r(0,38,800,6,'#12162b')+g(278,25,a('metro',train,-9))+r(0,38,800,2,'#82739c'));

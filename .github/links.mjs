@@ -18,12 +18,14 @@ for(const [id,label,icon,stroke,bg,width] of [
  ['email','Email',envelope,'#70463f','#39262c',84]
 ]){
  for(const compact of [false,true]){
-  const w=compact?144:width;
-  const h=compact?42:34;
-  const art=r(0,0,w-5,h,stroke,6)+r(1,1,w-7,h-2,bg,5)+
-    g(compact?14:10,(h-16)/2,icon)+
-    t(compact?38:33,h/2+5,label,compact?14:13,'#fff8ef',600);
-  const boxHeight=h+(compact?7:0);
+  const w=compact?180:width;
+  const h=compact?44:34;
+  const x=compact && ['linkedin','email'].includes(id)?5:0;
+  const y=compact && ['instagram','email'].includes(id)?8:0;
+  const art=r(x,y,w-5,h,stroke,6)+r(x+1,y+1,w-7,h-2,bg,5)+
+    g(compact?x+15:10,y+(h-16)/2,icon)+
+    t(compact?x+41:33,y+h/2+5,label,compact?15:13,'#fff8ef',600);
+  const boxHeight=h+y;
   writeFileSync('assets/link-'+id+(compact?'-compact':'')+'.svg',
    `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${boxHeight}" viewBox="0 0 ${w} ${boxHeight}"><title>${label}</title>${art}</svg>\n`);
  }

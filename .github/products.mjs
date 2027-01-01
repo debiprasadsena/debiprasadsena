@@ -80,7 +80,7 @@ const skills=[
 for(const mobile of [false,true]){
  const cols=mobile?2:4;
  const center=(y,str,size,c,weight)=>'<g text-anchor="middle">'+t(96,y,str,size,c,weight)+'</g>';
- save(mobile?'skills-small':'skills',mobile?394:798,mobile?278:134,'My skills',
+ save(mobile?'skills-small':'skills',mobile?394:798,mobile?278:134,'Things I love doing',
  skills.map(([title,detail,icon],i)=>g(i%cols*202,Math.floor(i/cols)*144,
  r(0,0,192,134,'#242338',11)+g(72,14,icon,2.2)+
  center(87,title,18,white,700)+center(112,detail,15,'#d1cde1',400))).join(''));

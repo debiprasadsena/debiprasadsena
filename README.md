@@ -16,7 +16,7 @@
 <picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/now-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/now.png"><source media="(max-width: 600px)" srcset="assets/now-small.svg"><img width="100%" src="assets/now.svg" alt="Currently working on"></picture>
 
 <!-- focus:start -->
-**[My portfolio](https://debiprasadsena.com/)** — Turning my desk into an interactive way to explore my work.
+**[My portfolio](https://debiprasadsena.com/)** — I’m building a virtual studio where you can explore my projects and peek at my bookshelf.
 <!-- focus:end -->
 
 ### Products &amp; explorations
@@ -24,7 +24,7 @@
 <p><a href="https://assignly.space/"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/assignly-small.png"><source media="(max-width: 600px)" srcset="assets/assignly-small.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/assignly.png"><img width="50%" src="assets/assignly.svg" alt="Assignly · Share design assignments and track reviews."></picture></a><a href="https://tithibara.com/"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/tithibara-small.png"><source media="(max-width: 600px)" srcset="assets/tithibara-small.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tithibara.png"><img width="50%" src="assets/tithibara.svg" alt="Tithibara · Compare Odia calendars and save lunar birthdays."></picture></a><br><a href="https://ohomed.debiprasadsena.com/"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/ohomed-small.png"><source media="(max-width: 600px)" srcset="assets/ohomed-small.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/ohomed.png"><img width="50%" src="assets/ohomed.svg" alt="OhoMed · A concept for hearing medicine labels in 11 Indian languages."></picture></a><a href="https://learn.tithibara.com/"><picture><source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/tithibara-learning-small.png"><source media="(max-width: 600px)" srcset="assets/tithibara-learning-small.svg"><source media="(prefers-reduced-motion: reduce)" srcset="assets/tithibara-learning.png"><img width="50%" src="assets/tithibara-learning.svg" alt="Tithibara Learning · Explore how the Sun and Moon shape festival dates."></picture></a>
 </p>
 
-### My skills
+### Things I love doing
 
 <picture><source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/skills-small.png"><source media="(prefers-reduced-motion: reduce)" srcset="assets/skills.png"><source media="(max-width: 600px)" srcset="assets/skills-small.svg"><img width="100%" src="assets/skills.svg" alt="Product strategy and prioritization, interface design and design systems, interaction design and prototyping, AI-assisted coding."></picture>
 

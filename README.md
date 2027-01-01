@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-<picture><source media="(max-width: 600px)" srcset="assets/intro-small.svg"><img width="100%" src="assets/intro.svg" alt="Hey, I’m Debi. Product designer and maker in Bengaluru."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/intro-small.svg"><img width="100%" src="assets/intro.svg" alt="Hey, I’m Debi. Product designer and builder in Bengaluru."></picture>
 
 <p align="center"><a href="https://debiprasadsena.com/">Portfolio ↗</a>　 ·　 <a href="https://www.linkedin.com/in/debiprasadsena">LinkedIn ↗</a>　 ·　 <a href="mailto:hi@debiprasadsena.com">Email me ↗</a></p>
 
@@ -15,25 +15,25 @@
 **[My portfolio](https://debiprasadsena.com/)** — Turning my desk into an interactive way to explore my work.
 <!-- focus:end -->
 
-<a href="https://ohomed.debiprasadsena.com/"><picture><source media="(max-width: 600px)" srcset="assets/ohomed-small.svg"><img width="100%" src="assets/ohomed.svg" alt="Recently built · OhoMed. Scan a medicine label or prescription and hear it explained in 11 Indian languages."></picture></a>
-
-### My experimental products
+### Products &amp; explorations
 
 <p align="center">
-  <a href="https://assignly.space/"><img width="394" src="assets/assignly.svg" alt="Assignly · Share design assignments and track reviews."></a>
-  <a href="https://tithibara.com/"><img width="394" src="assets/tithibara.svg" alt="Tithibara · Compare Odia calendars and save lunar birthdays."></a>
+  <a href="https://assignly.space/"><img width="355" src="assets/assignly.svg" alt="Assignly · Share design assignments and track reviews."></a>
+  <a href="https://tithibara.com/"><img width="355" src="assets/tithibara.svg" alt="Tithibara · Compare Odia calendars and save lunar birthdays."></a>
+  <br>
+  <a href="https://ohomed.debiprasadsena.com/"><img width="355" src="assets/ohomed.svg" alt="OhoMed · A concept for hearing medicine labels in 11 Indian languages."></a>
+  <a href="https://learn.tithibara.com/"><img width="355" src="assets/tithibara-learning.svg" alt="Tithibara Learning · Explore how the Sun and Moon shape festival dates."></a>
 </p>
 
-### My inventory
+### Tools I use
 
-<picture><source media="(max-width: 600px)" srcset="assets/inventory-small.svg"><img width="100%" src="assets/inventory.svg" alt="My toolkit includes Figma, FigJam, React, TypeScript, Claude Code and Codex."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/inventory-small.svg"><img width="100%" src="assets/inventory.svg" alt="My toolkit includes Figma, Claude Code and Codex."></picture>
 
-<details open>
-<summary><strong>My contribution garden</strong> · One plot per day</summary>
+### My contribution garden
 
-<img width="100%" src="assets/garden.svg" alt="My last 28 days on GitHub, from left to right. The more I contribute, the taller the flowers grow.">
+Each plant represents a day on GitHub. The number below it shows how many contributions I made that day.
 
-</details>
+<picture><source media="(max-width: 600px)" srcset="assets/garden-small.svg"><img width="100%" src="assets/garden.svg" alt="28 days of GitHub contributions in date order. A dash means no contributions, a sprout means 1–3, a pink bloom means 4–9 and a gold bloom means 10 or more."></picture>
 
 <details>
 <summary>Open the secret folder</summary>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 88" width="1280" height="352" shape-rendering="crispEdges">
+<title>Debi’s studio after hours</title>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.steam{animation:rise 3s steps(6) infinite}
+.late{animation-delay:-1.5s}
+.blink{animation:blink 2s steps(1) infinite}
+.cursor{animation:move 9s steps(12) infinite}
+.letter{animation:light 9s steps(1) infinite}
+}
+@keyframes rise{0%{opacity:0}30%{opacity:.8}100%{transform:translate(1px,-7px);opacity:0}}
+@keyframes blink{50%{opacity:.15}}
+@keyframes move{0%,18%,100%{transform:translate(0,2px)}25%,43%{transform:translate(16px,2px)}50%,68%{transform:translate(32px,2px)}75%,92%{transform:translate(51px,2px)}}
+@keyframes light{0%{fill:#ffbf76}19%,100%{fill:#fff4dc}}
+</style>
+<defs>
+<linearGradient id="wall" x2="0" y2="1"><stop stop-color="#202138"/><stop offset="1" stop-color="#473043"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ffbe63"/><stop offset=".45" stop-color="#ed7e32" stop-opacity=".55"/><stop offset="1" stop-color="#c55030" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="5" height="5" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#393853"/></pattern>
+<g id="shelf">
+<ellipse cx="40" cy="6" rx="57" ry="23" fill="url(#glow)"/>
+<path fill="#201521" d="M0 0h80v6H0z"/><path fill="#894433" d="M0 0h80v3H0z"/>
+<path fill="#cb7750" d="M0 0h80v1H0z"/><path fill="#ffce7e" d="M4 5h72v1H4z"/>
+</g>
+<g id="leaf"><path fill="#294338" d="M0 0h5v2h2v5H3V5H1V3H0z"/><path fill="#709453" d="M0 0h5v2h2v3H6V4H4V2H0z"/><path fill="#b0bd62" d="M1 0h3v1H1z"/></g>
+<g id="books">
+<path fill="#302235" d="M0 0h6v17H0zM7 3h5v14H7zM13 1h7v16h-7z"/>
+<path fill="#e58a62" d="M1 0h4v17H1z"/><path fill="#7a90ac" d="M7 3h4v14H7z"/><path fill="#d7ac76" d="M13 1h5v16h-5z"/>
+<path fill="#ffe6ae" d="M1 2h4v1H1zM7 14h4v1H7zM13 4h5v2h-5z"/>
+</g>
+<g id="clock" fill="#ffb463"><path d="M0 0h2v7H1V1H0zM4 0h2v7H5V1H4z"/><path class="blink" d="M8 2h1v1H8zM8 5h1v1H8z"/></g>
+</defs>
+<rect width="320" height="88" fill="url(#wall)"/>
+<use href="#shelf" x="15" y="22"/><use href="#shelf" x="225" y="22"/>
+<use href="#books" x="59" y="5"/><use href="#books" transform="translate(84 10) scale(.7)"/>
+<!-- Trailing pothos -->
+<path fill="#bb7954" d="M20 12h16v3h-2v7H22v-7h-2z"/><path fill="#efb773" d="M20 12h16v2H20zM31 14h3v8h-3z"/>
+<path fill="none" stroke="#688047" d="M28 12V7H17v4h-5v20h4v17M22 10v24"/>
+<use href="#leaf" x="26" y="5"/><use href="#leaf" x="33" y="8"/><use href="#leaf" x="17" y="4"/><use href="#leaf" x="10" y="9"/><use href="#leaf" x="12" y="18"/><use href="#leaf" x="22" y="15"/><use href="#leaf" x="22" y="26"/><use href="#leaf" x="12" y="29"/><use href="#leaf" x="16" y="39"/><use href="#leaf" transform="translate(12 23) scale(-1 1)"/><use href="#leaf" transform="translate(16 47) scale(-1 1)"/>
+<!-- Camera -->
+<path fill="#151423" d="M237 9h5V6h10v3h5v13h-20z"/><path fill="#c2ad99" d="M237 9h20v4h-20zM243 7h8v2h-8z"/>
+<circle cx="247" cy="15" r="6" fill="#545069"/><circle cx="247" cy="15" r="4" fill="#121621"/><path fill="#99dbdc" d="M245 12h3v2h-3z"/>
+<use href="#books" x="277" y="5"/>
+<!-- Desk and lamp -->
+<path fill="#995038" d="M0 69h320v19H0z"/><path fill="#dc8048" d="M0 69h320v2H0zM0 82h320v1H0z"/>
+<path fill="#562b31" d="M0 83h320v5H0zM4 75h60v1H4zM219 79h79v1h-79z"/>
+<ellipse cx="290" cy="61" rx="38" ry="25" fill="url(#glow)"/>
+<path fill="#f8b858" d="M290 46h2v25h-2z"/><path fill="#2a1c29" d="M279 70h24v3h-24zM275 47v-5h3v-4h4v-3h17v3h4v4h3v5z"/>
+<path fill="#fff2ae" d="M276 46h29v2h-29z"/><path fill="#865048" d="M282 35h15v1h-15zM278 38h4v2h-4z"/>
+<!-- Clock -->
+<rect x="230" y="54" width="36" height="17" rx="3" fill="#ae6237"/><rect x="232" y="56" width="32" height="13" rx="2" fill="#251c2a"/>
+<use href="#clock" x="239" y="59"/><path fill="#ffb463" d="M250 59h2v7h-1v-6h-1zM254 59h2v7h-1v-6h-1z"/>
+<!-- Desk plant -->
+<g transform="translate(38 59)"><use href="#leaf" transform="scale(-2 -2)"/><use href="#leaf" transform="scale(2 -2)"/><use href="#leaf" transform="rotate(45) scale(-2 -2)"/><use href="#leaf" transform="translate(2 0) scale(-1.5 -1)"/></g>
+<path fill="#b26c53" d="M27 57h22v4h-2v10H29V61h-2z"/><path fill="#edaa6d" d="M27 57h22v2H27zM44 61h3v10h-3z"/>
+<!-- Coffee -->
+<path fill="#ffc58a" d="M73 59h16v2h5v8h-5v3H73z"/><path fill="#804636" d="M89 63h3v4h-3zM74 60h13v1H74z"/><path fill="#cc825d" d="M73 61h5v11h-5z"/>
+<g fill="none" stroke="#ffeecb"><path class="steam" d="M78 57v-3h-2v-4h2v-3"/><path class="steam late" d="M84 57v-4h2v-3h-2v-3"/></g>
+<!-- Display -->
+<path fill="#93848b" d="M151 60h18v9h6v2h-30v-2h6z"/>
+<rect x="104" y="7" width="112" height="56" rx="3" fill="#100f1d"/>
+<path fill="#c5b3aa" d="M104 58h112v5H104z"/>
+<path fill="#1a1b31" d="M107 10h106v46H107z"/><path fill="url(#grid)" d="M107 10h106v46H107z"/>
+<g fill="#fff4dc" transform="translate(133 19) scale(2)">
+<path class="letter" fill-rule="evenodd" d="M5 0h2v11H1v-1H0V5h1V4h4zM2 6v3h3V6z"/>
+<path class="letter" style="animation-delay:2.25s" fill-rule="evenodd" d="M9 4h5v1h1v3h-5v1h5v2H9v-1H8V5h1zM10 6v1h3V6z"/>
+<path class="letter" style="animation-delay:4.5s" fill-rule="evenodd" d="M16 0h2v4h4v1h1v5h-1v1h-6zM18 6v3h3V6z"/>
+<path class="letter" style="animation-delay:6.75s" d="M25 1h2v2h-2zM25 4h2v7h-2z"/>
+</g>
+<g class="cursor" transform="translate(0 2)"><path fill="#95e3cf" d="M141 39v12h2v-2h2v3h2v-4h-1v-2h4v-1h-2v-2h-3v-2h-2v-2z"/></g>
+<path fill="#29202d" d="M109 73h102v2h3v5H106v-5h3z"/>
+<path fill="#d2b6a0" d="M129 72h62v6h-62zM198 73h8v5h-8z"/>
+<path stroke="#74606a" stroke-dasharray="3 1" d="M130 73h60M130 75h60M130 77h12m36 0h12"/>
+</svg>

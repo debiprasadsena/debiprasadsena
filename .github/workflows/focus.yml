@@ -1,0 +1,33 @@
+name: Update current project
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: Project name
+        required: true
+      url:
+        description: Public project URL (https)
+        required: true
+      note:
+        description: What are you working on?
+        required: true
+permissions:
+  contents: write
+concurrency: profile-focus
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update the profile
+        env:
+          PROJECT: ${{ inputs.project }}
+          URL: ${{ inputs.url }}
+          NOTE: ${{ inputs.note }}
+        run: |
+          node .github/focus.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "Update current project"
+          git push
